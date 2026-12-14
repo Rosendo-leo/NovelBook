@@ -36,7 +36,7 @@ class Cancelado(Exception):
     pass
 
 
-@dataclass
+@dataclass(frozen=True)
 class Site:
     """Como achar os capítulos de um site.
 
